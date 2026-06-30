@@ -1,0 +1,242 @@
+/* =========================================
+   Login Page
+========================================= */
+
+.main {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 40px 20px;
+}
+
+/* =========================================
+   Container
+========================================= */
+
+.container {
+  width: 100%;
+  max-width: 450px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* =========================================
+   Login Card
+========================================= */
+
+.loginCard {
+  width: 100%;
+
+  padding: 35px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+
+  border-radius: 18px;
+
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255, 255, 255, 0.6);
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* =========================================
+   Heading
+========================================= */
+
+.loginCard h1 {
+  text-align: center;
+
+  color: #00b8d9;
+
+  font-size: 2rem;
+  font-weight: 700;
+
+  margin-bottom: 10px;
+}
+
+/* =========================================
+   Labels
+========================================= */
+
+.loginCard label {
+  color: #444;
+
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* =========================================
+   Inputs
+========================================= */
+
+.loginCard input {
+  width: 100%;
+
+  padding: 14px 16px;
+
+  border: 1px solid #d9d9d9;
+  border-radius: 10px;
+
+  background: #ffffff;
+
+  color: #333;
+
+  font-size: 15px;
+
+  transition: all 0.3s ease;
+}
+
+.loginCard input::placeholder {
+  color: #999;
+}
+
+.loginCard input:focus {
+  outline: none;
+
+  border-color: #00d9ff;
+
+  box-shadow: 0 0 0 4px rgba(0, 217, 255, 0.15);
+}
+
+/* =========================================
+   Buttons
+========================================= */
+
+.buttonGroup {
+  display: flex;
+  flex-direction: column;
+
+  gap: 12px;
+
+  margin-top: 10px;
+}
+
+.loginCard button {
+  width: 100%;
+
+  padding: 14px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: #00d9ff;
+
+  color: #ffffff;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.loginCard button:hover {
+  background: #00b7d6;
+
+  transform: translateY(-2px);
+}
+
+.loginCard button:active {
+  transform: translateY(0);
+}
+
+/* =========================================
+   Secondary Button
+========================================= */
+
+.signupBtn {
+  background: transparent !important;
+
+  color: #00b8d9 !important;
+
+  border: 2px solid #00b8d9 !important;
+}
+
+.signupBtn:hover {
+  background: #00b8d9 !important;
+
+  color: #ffffff !important;
+}
+
+/* =========================================
+   Data Box
+========================================= */
+
+.dataBox {
+  width: 100%;
+
+  padding: 25px;
+
+  border-radius: 18px;
+
+  background: rgba(255, 255, 255, 0.85);
+
+  backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255, 255, 255, 0.6);
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+
+  color: #333;
+}
+
+.dataBox h2 {
+  color: #00b8d9;
+
+  margin-bottom: 15px;
+}
+
+.dataBox p {
+  margin: 8px 0;
+
+  line-height: 1.6;
+}
+
+/* =========================================
+   Mobile
+========================================= */
+
+@media (max-width: 768px) {
+  .main {
+    padding: 25px 15px;
+  }
+
+  .container {
+    max-width: 100%;
+  }
+
+  .loginCard,
+  .dataBox {
+    padding: 25px;
+  }
+
+  .loginCard h1 {
+    font-size: 1.7rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .loginCard,
+  .dataBox {
+    padding: 20px;
+  }
+
+  .loginCard h1 {
+    font-size: 1.5rem;
+  }
+
+  .loginCard input,
+  .loginCard button {
+    padding: 12px;
+  }
+}

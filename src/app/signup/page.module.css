@@ -1,0 +1,215 @@
+/* =========================================
+   Signup Page
+========================================= */
+
+.main {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 40px 20px;
+}
+
+/* =========================================
+   Container
+========================================= */
+
+.container {
+  width: 100%;
+  max-width: 500px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* =========================================
+   Signup Card
+========================================= */
+
+.signupCard {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 18px;
+
+  padding: 35px;
+
+  background: rgba(255, 255, 255, 0.85);
+
+  backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255, 255, 255, 0.6);
+
+  border-radius: 18px;
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* =========================================
+   Heading
+========================================= */
+
+.signupCard h1 {
+  text-align: center;
+
+  font-size: 2rem;
+
+  color: #00b8d9;
+
+  margin-bottom: 10px;
+}
+
+/* =========================================
+   Labels
+========================================= */
+
+.signupCard label {
+  font-size: 15px;
+
+  font-weight: 600;
+
+  color: #444;
+}
+
+/* =========================================
+   Inputs
+========================================= */
+
+.signupCard input {
+  width: 100%;
+
+  padding: 14px 16px;
+
+  border: 1px solid #d8d8d8;
+
+  border-radius: 10px;
+
+  font-size: 15px;
+
+  background: white;
+
+  color: #333;
+
+  transition: all 0.3s ease;
+}
+
+.signupCard input::placeholder {
+  color: #999;
+}
+
+.signupCard input:focus {
+  outline: none;
+
+  border-color: #00d9ff;
+
+  box-shadow: 0 0 0 4px rgba(0, 217, 255, 0.15);
+}
+
+/* =========================================
+   Buttons
+========================================= */
+
+.buttonGroup {
+  display: flex;
+  flex-direction: column;
+
+  gap: 12px;
+
+  margin-top: 10px;
+}
+
+.buttonGroup button {
+  width: 100%;
+
+  padding: 14px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+/* Create Account */
+
+.primaryBtn {
+  background: #00d9ff;
+
+  color: white;
+}
+
+.primaryBtn:hover {
+  background: #00b7d6;
+
+  transform: translateY(-2px);
+}
+
+/* Back to Login */
+
+.secondaryBtn {
+  background: transparent;
+
+  color: #00b8d9;
+
+  border: 2px solid #00b8d9;
+}
+
+.secondaryBtn:hover {
+  background: #00b8d9;
+
+  color: white;
+}
+
+/* Disabled */
+
+.buttonGroup button:disabled {
+  opacity: 0.6;
+
+  cursor: not-allowed;
+
+  transform: none;
+}
+
+/* =========================================
+   Responsive
+========================================= */
+
+@media (max-width: 768px) {
+  .main {
+    padding: 25px 15px;
+  }
+
+  .signupCard {
+    padding: 25px;
+  }
+
+  .signupCard h1 {
+    font-size: 1.7rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .signupCard {
+    padding: 20px;
+  }
+
+  .signupCard h1 {
+    font-size: 1.5rem;
+  }
+
+  .signupCard input,
+  .buttonGroup button {
+    padding: 12px;
+  }
+}
