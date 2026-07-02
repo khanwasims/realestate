@@ -1,8 +1,48 @@
 # 🏡 Prime Properties - Real Estate Management System
 
-A modern full-stack Real Estate Management System built with **Next.js**, **React**, **Node.js**, and **Express.js**.
+A modern full-stack Real Estate Management System built using **Next.js**, **React**, **Node.js**, and **Express.js**.
 
-This application provides a clean dashboard for managing property listings with secure authentication and a modern user interface.
+The application provides secure authentication, property management, and a responsive dashboard for managing real estate listings.
+
+---
+
+# 🚀 Live Application
+
+### 🌐 Frontend (Vercel)
+
+**https://realestatebykhanwasims.vercel.app**
+
+### ⚙️ Backend API (Render)
+
+**https://realestate-backend-j2bz.onrender.com**
+
+### 💻 GitHub Repository
+
+**https://github.com/khanwasims/realestate**
+
+---
+
+# 📌 Project Status
+
+✅ Frontend Deployed on Vercel
+
+✅ Backend Deployed on Render
+
+✅ JWT Authentication
+
+✅ User Registration & Login
+
+✅ Protected Dashboard
+
+✅ Property Listing
+
+🚧 Add Property (In Progress)
+
+🚧 Edit Property (In Progress)
+
+🚧 Delete Property (In Progress)
+
+🚧 MongoDB Integration (Planned)
 
 ---
 
@@ -10,102 +50,72 @@ This application provides a clean dashboard for managing property listings with 
 
 ## 🔐 Authentication
 
+- User Signup
 - User Login
-- User Registration
 - JWT Authentication
-- Protected Dashboard
-- Logout
+- Protected Routes
+- Secure Logout
 
 ---
 
 ## 🏠 Property Management
 
 - View Properties
-- Add Property
-- Edit Property
-- Delete Property
-- Property Cards
+- Responsive Property Cards
 - Property Images
 - Property Details
+- Property Dashboard
 
 ---
 
-## 🎨 Modern Dashboard
+## 🎨 User Interface
 
-- Responsive Sidebar Navigation
-- Glassmorphism UI
-- Responsive Design
-- Modern Property Cards
-- Mobile Friendly Layout
-
----
-
-## 🖼 Property Information
-
-Each property contains:
-
-- Title
-- Description
-- Price
-- City
-- Address
-- Property Type
-- Status
-- Bedrooms
-- Bathrooms
-- Area (Sq Ft)
-- Property Image
+- Modern Dashboard
+- Responsive Sidebar
+- Glassmorphism Design
+- Mobile Friendly
+- Clean User Experience
 
 ---
 
-# 🛠 Tech Stack
+## 🛠 Tech Stack
 
 ### Frontend
 
 - Next.js
 - React
-- CSS Modules
 - JavaScript
+- CSS Modules
+- Axios
 
 ### Backend
 
 - Node.js
 - Express.js
-- JWT Authentication
+- JWT
+- bcryptjs
+- CORS
 
-### Database
+### Deployment
 
-- JSON (Development)
-
-Future:
-
-- MongoDB Atlas
+- Frontend → Vercel
+- Backend → Render
 
 ---
 
-# 📂 Project Structure
+# 📂 Repository Structure
 
-```
+```text
 realestate/
 │
-├── my-apprealestate/
-│   ├── src/
-│   ├── public/
-│   ├── package.json
-│   └── ...
+├── my-apprealestate/        # Next.js Frontend
 │
-└── real-estate-simple-backend/
-    ├── controllers/
-    ├── routes/
-    ├── middleware/
-    ├── data/
-    ├── package.json
-    └── ...
+└── real-estate-simple-backend/   # Express Backend
 ```
 
 ---
 
-# 🚀 Installation
+# 🚀 Getting Started
 
 ## Clone Repository
 
@@ -113,56 +123,34 @@ realestate/
 git clone https://github.com/khanwasims/realestate.git
 ```
 
-Go to project
+### Frontend
 
 ```bash
-cd realestate/my-apprealestate
-```
-
-Install dependencies
-
-```bash
+cd my-apprealestate
 npm install
+npm run dev
 ```
 
-Start Frontend
+Runs at:
 
-```bash
-npm run dev
+```
+http://localhost:3000
 ```
 
 ---
 
-## Backend
-
-Go to backend folder
+### Backend
 
 ```bash
 cd real-estate-simple-backend
-```
-
-Install packages
-
-```bash
 npm install
-```
-
-Start server
-
-```bash
 npm start
 ```
 
-Backend runs on
+Runs at:
 
 ```
 http://localhost:5000
-```
-
-Frontend runs on
-
-```
-http://localhost:3000
 ```
 
 ---
@@ -172,11 +160,9 @@ http://localhost:3000
 ## Authentication
 
 ```
-POST /api/auth/login
-POST /api/auth/signup
+POST   /api/auth/signup
+POST   /api/auth/login
 ```
-
----
 
 ## Properties
 
@@ -189,94 +175,44 @@ DELETE /api/properties/:id
 
 ---
 
-# 📸 Screens
+# 🗺 Roadmap
 
-- Login Page
-- Signup Page
-- Dashboard
-- Sidebar Navigation
-- Property Cards
-- Add Property Modal
-- Edit Property Modal
-- Delete Confirmation Modal
-
----
-
-# 🚧 Roadmap
-
-### Completed
+### ✅ Completed
 
 - Authentication
-- Dashboard
+- JWT Security
+- Responsive Dashboard
 - Sidebar Navigation
+- Live Deployment
 - Property Listing
-- Responsive UI
+- GitHub Integration
 
-### In Progress
+### 🚧 In Progress
 
-- Add Property Popup
-- Edit Property Popup
-- Delete Property Popup
+- Add Property
+- Edit Property
+- Delete Property
+- Better UI/UX
 
-### Planned
-
-- Search Properties
-- Property Filters
-- User Management
-- Property Images Upload
-- Profile Management
-- Dashboard Analytics
-- Dark Mode
-- Notifications
-- MongoDB Integration
-- Deployment
-
----
-
-# 🌐 Deployment
-
-Frontend
-
-- Vercel
-
-Backend
-
-- Render
-
-Database
+### 🔮 Planned
 
 - MongoDB Atlas
-
----
-
-# 💡 Future Enhancements
-
-- Property Search
-- Advanced Filters
+- Cloudinary Image Upload
+- Search & Filters
 - Favorites
-- Google Maps Integration
-- Image Upload
-- Cloudinary Storage
 - Admin Dashboard
-- Agent Management
-- Customer Portal
-- Booking System
-- Email Notifications
-- PDF Property Reports
+- Analytics
+- User Profiles
+- Maps Integration
+- AI Property Assistant
 
 ---
 
 # 🤝 Contributing
 
-Contributions, issues and feature requests are welcome.
+Contributions, ideas, and suggestions are always welcome.
 
-Feel free to fork the project and submit a Pull Request.
-
----
-
-# 📄 License
-
-This project is developed for educational and portfolio purposes.
+Feel free to fork the repository and submit a Pull Request.
 
 ---
 
@@ -284,14 +220,10 @@ This project is developed for educational and portfolio purposes.
 
 **Wasim Khan**
 
-GitHub
-
-https://github.com/khanwasims
+GitHub: https://github.com/khanwasims
 
 ---
 
-## ⭐ If you like this project
+# ⭐ Support
 
-Please consider giving it a ⭐ on GitHub.
-
-It helps support the project and motivates future development.
+If you found this project helpful, please consider giving it a ⭐ on GitHub.
