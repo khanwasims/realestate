@@ -95,7 +95,7 @@ export default function PropertiesPage() {
   const loadProperties = async (keepView = false) => {
     try {
       setLoading(true);
-      const response = await fetch("http://localhost:5000/api/properties", {
+      const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/properties`, {
         headers: getHeaders(),
       });
       if (!response.ok) {
@@ -153,7 +153,7 @@ export default function PropertiesPage() {
     event.preventDefault();
     setActionLoading(true);
     try {
-      const response = await fetch("http://localhost:5000/api/properties", {
+      const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/properties`, {
         method: "POST",
         headers: getHeaders(),
         body: JSON.stringify(propertyForm),
@@ -180,7 +180,7 @@ export default function PropertiesPage() {
     setActionLoading(true);
     try {
       const propertyId = getPropertyId(selectedProperty);
-      const response = await fetch(`http://localhost:5000/api/properties/${propertyId}`, {
+      const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/properties/${propertyId}`, {
         method: "PUT",
         headers: getHeaders(),
         body: JSON.stringify(propertyForm),
@@ -225,7 +225,7 @@ export default function PropertiesPage() {
     try {
       await Promise.all(
         selectedIds.map((propertyId) =>
-          fetch(`http://localhost:5000/api/properties/${propertyId}`, {
+          fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/properties/${propertyId}`, {
             method: "DELETE",
             headers: getHeaders(),
           })
